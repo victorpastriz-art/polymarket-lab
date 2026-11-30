@@ -1,6 +1,6 @@
 # Paper trading — carteras ficticias en Polymarket
 
-_Actualizado: 2026-11-30 10:03 UTC · reglas en [REGLAS.md](REGLAS.md)_
+_Actualizado: 2026-11-30 10:58 UTC · reglas en [REGLAS.md](REGLAS.md)_
 
 ## H4-24h
 
@@ -12,11 +12,11 @@ _Actualizado: 2026-11-30 10:03 UTC · reglas en [REGLAS.md](REGLAS.md)_
 
 ## H4-4h
 
-- Operaciones: **19265** (18760 resueltas, 465 abiertas, 40 anuladas)
-- Aciertos: **53.5%** (precio medio pagado 0.540)
-- P&L ficticio: **-1387.92 $** sobre 187600 $
-- Rendimiento por $: **-0.74%** (IC 95% por evento: -2.12% a +0.58%)
-- **Veredicto:** En curso (18760/200 resueltas, 9/30 días).
+- Operaciones: **19265** (18825 resueltas, 400 abiertas, 40 anuladas)
+- Aciertos: **53.6%** (precio medio pagado 0.540)
+- P&L ficticio: **-1294.31 $** sobre 188250 $
+- Rendimiento por $: **-0.69%** (IC 95% por evento: -2.08% a +0.67%)
+- **Veredicto:** En curso (18825/200 resueltas, 9/30 días).
 
 ## H2-control
 
