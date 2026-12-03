@@ -1,50 +1,50 @@
 # Paper trading — carteras ficticias en Polymarket
 
-_Actualizado: 2026-12-03 04:05 UTC · reglas en [REGLAS.md](REGLAS.md)_
+_Actualizado: 2026-12-03 04:59 UTC · reglas en [REGLAS.md](REGLAS.md)_
 
 ## H4-24h
 
-- Operaciones: **27362** (24982 resueltas, 2358 abiertas, 22 anuladas)
+- Operaciones: **27362** (25081 resueltas, 2259 abiertas, 22 anuladas)
 - Aciertos: **51.6%** (precio medio pagado 0.530)
-- P&L ficticio: **-6096.74 $** sobre 249820 $
-- Rendimiento por $: **-2.44%** (IC 95% por evento: -3.56% a -1.27%)
-- **Veredicto:** En curso (24982/200 resueltas, 12/30 días).
+- P&L ficticio: **-6222.93 $** sobre 250810 $
+- Rendimiento por $: **-2.48%** (IC 95% por evento: -3.66% a -1.35%)
+- **Veredicto:** En curso (25081/200 resueltas, 12/30 días).
 
 ## H4-4h
 
-- Operaciones: **24767** (24152 resueltas, 567 abiertas, 48 anuladas)
+- Operaciones: **24767** (24239 resueltas, 480 abiertas, 48 anuladas)
 - Aciertos: **52.9%** (precio medio pagado 0.538)
-- P&L ficticio: **-3668.71 $** sobre 241520 $
-- Rendimiento por $: **-1.52%** (IC 95% por evento: -2.79% a -0.27%)
-- **Veredicto:** En curso (24152/200 resueltas, 12/30 días).
+- P&L ficticio: **-3762.98 $** sobre 242390 $
+- Rendimiento por $: **-1.55%** (IC 95% por evento: -2.73% a -0.36%)
+- **Veredicto:** En curso (24239/200 resueltas, 12/30 días).
 
 ## H2-control
 
-- Operaciones: **755** (702 resueltas, 53 abiertas, 0 anuladas)
-- Aciertos: **7.3%** (precio medio pagado 0.099)
-- P&L ficticio: **-1296.45 $** sobre 7020 $
-- Rendimiento por $: **-18.47%** (IC 95% por evento: -42.77% a +9.72%)
+- Operaciones: **755** (718 resueltas, 37 abiertas, 0 anuladas)
+- Aciertos: **7.4%** (precio medio pagado 0.100)
+- P&L ficticio: **-1296.20 $** sobre 7180 $
+- Rendimiento por $: **-18.05%** (IC 95% por evento: -42.35% a +9.07%)
 
 ## Azar
 
-- Operaciones: **27396** (24999 resueltas, 2372 abiertas, 25 anuladas)
+- Operaciones: **27396** (25109 resueltas, 2262 abiertas, 25 anuladas)
 - Aciertos: **50.5%** (precio medio pagado 0.533)
-- P&L ficticio: **-10423.45 $** sobre 249990 $
-- Rendimiento por $: **-4.17%** (IC 95% por evento: -5.37% a -3.00%)
+- P&L ficticio: **-10484.28 $** sobre 251090 $
+- Rendimiento por $: **-4.18%** (IC 95% por evento: -5.41% a -2.96%)
 
 ## H5-24h
 
-- Operaciones: **3259** (3006 resueltas, 244 abiertas, 9 anuladas)
-- Aciertos: **64.5%** (precio medio pagado 0.669)
-- P&L ficticio: **-1048.95 $** sobre 30060 $
-- Rendimiento por $: **-3.49%** (IC 95% por evento: -6.16% a -0.79%)
-- **Veredicto:** En curso (3006/200 resueltas, 11/30 días).
+- Operaciones: **3259** (3051 resueltas, 199 abiertas, 9 anuladas)
+- Aciertos: **64.4%** (precio medio pagado 0.669)
+- P&L ficticio: **-1086.40 $** sobre 30510 $
+- Rendimiento por $: **-3.56%** (IC 95% por evento: -6.26% a -0.92%)
+- **Veredicto:** En curso (3051/200 resueltas, 11/30 días).
 
 ## H5-4h
 
-- Operaciones: **4431** (4313 resueltas, 104 abiertas, 14 anuladas)
-- Aciertos: **63.0%** (precio medio pagado 0.645)
-- P&L ficticio: **-924.71 $** sobre 43130 $
-- Rendimiento por $: **-2.14%** (IC 95% por evento: -4.30% a +0.22%)
-- **Veredicto:** En curso (4313/200 resueltas, 11/30 días).
+- Operaciones: **4431** (4360 resueltas, 57 abiertas, 14 anuladas)
+- Aciertos: **63.1%** (precio medio pagado 0.645)
+- P&L ficticio: **-830.82 $** sobre 43600 $
+- Rendimiento por $: **-1.91%** (IC 95% por evento: -4.15% a +0.31%)
+- **Veredicto:** En curso (4360/200 resueltas, 11/30 días).
 
