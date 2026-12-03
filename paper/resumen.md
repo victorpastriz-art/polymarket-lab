@@ -1,22 +1,22 @@
 # Paper trading — carteras ficticias en Polymarket
 
-_Actualizado: 2026-12-03 07:58 UTC · reglas en [REGLAS.md](REGLAS.md)_
+_Actualizado: 2026-12-03 08:58 UTC · reglas en [REGLAS.md](REGLAS.md)_
 
 ## H4-24h
 
-- Operaciones: **27612** (25371 resueltas, 2219 abiertas, 22 anuladas)
-- Aciertos: **51.5%** (precio medio pagado 0.530)
-- P&L ficticio: **-7027.03 $** sobre 253710 $
-- Rendimiento por $: **-2.77%** (IC 95% por evento: -3.94% a -1.60%)
-- **Veredicto:** En curso (25371/200 resueltas, 12/30 días).
+- Operaciones: **27612** (25456 resueltas, 2134 abiertas, 22 anuladas)
+- Aciertos: **51.4%** (precio medio pagado 0.530)
+- P&L ficticio: **-7210.36 $** sobre 254560 $
+- Rendimiento por $: **-2.83%** (IC 95% por evento: -4.03% a -1.72%)
+- **Veredicto:** En curso (25456/200 resueltas, 12/30 días).
 
 ## H4-4h
 
-- Operaciones: **25009** (24561 resueltas, 400 abiertas, 48 anuladas)
-- Aciertos: **52.6%** (precio medio pagado 0.538)
-- P&L ficticio: **-4997.11 $** sobre 245610 $
-- Rendimiento por $: **-2.03%** (IC 95% por evento: -3.18% a -0.86%)
-- **Veredicto:** En curso (24561/200 resueltas, 12/30 días).
+- Operaciones: **25009** (24672 resueltas, 289 abiertas, 48 anuladas)
+- Aciertos: **52.6%** (precio medio pagado 0.537)
+- P&L ficticio: **-5185.55 $** sobre 246720 $
+- Rendimiento por $: **-2.10%** (IC 95% por evento: -3.33% a -0.92%)
+- **Veredicto:** En curso (24672/200 resueltas, 12/30 días).
 
 ## H2-control
 
@@ -27,10 +27,10 @@ _Actualizado: 2026-12-03 07:58 UTC · reglas en [REGLAS.md](REGLAS.md)_
 
 ## Azar
 
-- Operaciones: **27646** (25409 resueltas, 2212 abiertas, 25 anuladas)
+- Operaciones: **27646** (25490 resueltas, 2131 abiertas, 25 anuladas)
 - Aciertos: **50.5%** (precio medio pagado 0.532)
-- P&L ficticio: **-10640.00 $** sobre 254090 $
-- Rendimiento por $: **-4.19%** (IC 95% por evento: -5.39% a -3.00%)
+- P&L ficticio: **-10753.52 $** sobre 254900 $
+- Rendimiento por $: **-4.22%** (IC 95% por evento: -5.43% a -2.99%)
 
 ## H5-24h
 
